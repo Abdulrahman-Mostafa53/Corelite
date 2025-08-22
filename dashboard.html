@@ -1,0 +1,1779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="pop-up">
+        <span></span>
+        <p>Create a report</p>
+        <form action="">
+            <div class="ds">
+                <label for="ds">Description</label>
+                <input type="text" id="ds" placeholder="Describe the issue" required>
+            </div>
+            <div class="time">
+                <label for="time">Time</label>
+                <input type="time" name="" id="time" required>
+            </div>
+            <div class="date">
+                <label for="date">Date</label>
+                <input type="date" id="date" required>
+            </div>
+            <div class="select">
+                <label for="select">Category</label>
+                <select id="select" required>
+                    <option value="0">Electrical Maintainance</option>
+                    <option value="1">Plumbing and Sanitation</option>
+                    <option value="2">HVAC</option>
+                    <option value="3">Structural and Fixures</option>
+                    <option value="4">Medical Facility Infrastructure</option>
+                    <option value="5">Elevators and Mobility System</option>
+                </select>
+            </div>
+            <div class="main-bt">
+                <input type="submit" value="Confirm Report">
+            </div> 
+        </form>
+    </div>
+    <div class="pop-up appoint">
+        <span></span>
+        <p>Set An Appointment</p>
+        <form action="">
+            <div class="name">
+                <label for="nm">Name</label>
+                <input type="text" id="nm" placeholder="Patient Name" required>
+            </div>
+            <div class="id">
+                <label for="id">Id</label>
+                <input  type="text" id="id" placeholder="Patient Id" required>
+            </div>
+            <div class="date">
+                <label for="date">Date</label>
+                <input  type="date" id="date" required>
+            </div>
+            <div class="age">
+                <label for="quantity">Age</label>
+                <input  type="number" id="quantity" name="quantity" min="1" max="140" required>
+            </div>
+            <div class="select">
+                <label for="select">Gender</label>
+                <select  id="select" required>
+                    <option value="0">Male</option>
+                    <option value="1">Female</option>
+                </select>
+            </div>
+            <div class="main-bt">
+            <input type="submit" class="button">
+            </div> 
+        </form>
+    </div>
+    <div class="pop-up delete">
+        <p>Are you sure you want to delete?</p>
+        <div class="main-bt">
+            <button class="button">Cancel</button>
+            <button class="button">Confirm</button>
+        </div> 
+    </div>
+    <div class="pop-up Edit">
+        <span></span>
+        <p>Edit An Appointment</p>
+        <form action="">
+            <div class="name">
+                <label for="nm">Name</label>
+                <input  type="text" id="nm" placeholder="Patient Name" required>
+            </div>
+            <div class="id">
+                <label for="id">Id</label>
+                <input  type="text" id="id" placeholder="Patient Id" required>
+            </div>
+            <div class="date">
+                <label for="date">Date</label>
+                <input  type="date" id="date" required>
+            </div>
+            <div class="age">
+                <label for="quantity">Quantity (between 1 and 5):</label>
+                <input  type="number" id="quantity" name="quantity" min="1" max="5" required>
+            </div>
+            <div class="select">
+                <label for="select">Gender</label>
+                <select  id="select" required>
+                    <option value="0">Male</option>
+                    <option value="1">Female</option>
+                </select>
+            </div>
+            <div class="main-bt">
+                <button class="button">Cancel</button>
+                <input type="submit" value="Confirm">
+            </div> 
+        </form>
+    </div>
+    <div class="template">
+        <section class="header">
+            <div class="input">
+                <input type="search" placeholder="Search">
+                <div><i class="fa-solid fa-magnifying-glass"></i></div>
+            </div>
+            <div class="user">
+                <i class="fa-solid fa-phone"></i>
+                <i class="fa-solid fa-bell"></i>
+                <div class="image"><img src="imgs/team-1.png" alt=""></div>
+                <div class="text">
+                    <p>John Doe</p>
+                    <p>Admin</p>
+                </div>
+            </div>
+        </section>
+        <section class="nav origin">
+            <div class="image">
+                <img src="imgs/Logo.png" alt="">
+                <i class="fa-solid fa-angle-right"></i>
+            </div>
+            <ul>
+                <li><i class="fa-solid fa-cube"></i>Dashboard</li>        
+                <li><i class="fa-solid fa-gear"></i>Settings</li>
+                <li><i class="fa-solid fa-user-doctor"></i>Doctor</li>
+                <li><i class="fa-regular fa-calendar"></i>Appointments</li>
+                <li><i class="fa-solid fa-money-bill-wave"></i>Profits</li>
+                <li><i class="fa-solid fa-notes-medical"></i>Reports</li>
+            </ul>
+        </section>
+        <section class="nav alternate">
+            <div class="image">
+                <i class="fa-solid fa-angle-right"></i>
+            </div>
+            <ul>
+                <li><i class="fa-solid fa-cube"></i></li>        
+                <li><i class="fa-solid fa-gear"></i></li>
+                <li><i class="fa-solid fa-user-doctor"></i></li>
+                <li><i class="fa-regular fa-calendar"></i></li>
+                <li><i class="fa-solid fa-money-bill-wave"></i></li>
+                <li><i class="fa-solid fa-notes-medical"></i></li>
+            </ul>
+        </section>
+        <section class="main dashboard">
+            <div group="0" index="0">
+                <p>Total Doctors :<span>-142-</span></p>
+                <div class="image"><img src="imgs/Doctor (2).png" alt=""></div>
+            </div>
+            <div group="0" index="1">
+                <p>Total Patients :<span>-866-</span></p>
+                <div class="image"><img src="imgs/Patient (1).png" alt=""></div>
+            </div>
+            <div group="4" index="0">
+                <p>Total Surgeries :<span>-503-</span></p>
+                <div class="image"><img src="imgs/Surgery.png" alt=""></div>
+            </div>
+            <div group="1" index="0">
+                <h2>Patients Acceptance</h2>
+                <span></span>
+                <div class="down-info">
+                    <div class="percen">
+                        <span>Perfect</span>
+                        <span>Fine</span>
+                        <span>Bad</span>  
+                    </div>
+                    <div class="image"><img src="imgs/donut graph.png" alt=""></div>
+                </div>
+            </div>
+            <div group="1" index="1">
+                <span></span>
+                <h2>Ages</h2>
+                <div>
+                    <div class="image"><img src="imgs/bar graph.png" alt=""></div>
+                    <div class="ages">
+                        <span>1-8</span>
+                        <span>9-15</span>
+                        <span>16-25</span>
+                        <span>26-40</span>
+                        <span>41-60</span>
+                        <span>61-80</span>
+                    </div>
+                </div>
+            </div>
+            <div group="5" index="0">
+                <div>
+                    <p><span>oops</span>you have no reports!</p>
+                    <img src="imgs/report.png">
+                </div>
+                <h2>Report</h2>
+                <div class="reports">
+                    <div class="report">
+                        <div class="image"><img src="imgs/Plumbing.png" alt=""></div>
+                        <div class="text">
+                            <p>2nd floor Bathroom had a broken door</p>
+                            <p>10 minutes ago</p>
+                        </div>
+                        <i class="checked fa-solid fa-check"></i>
+                    </div>
+                </div>
+                <div class="main-bt">
+                    <button class="button">Create A Report</button>
+                </div> 
+            </div>
+            <div group="2" index="0">
+                <div>
+                    <h2>Patients Appointments</h2>
+                    <div class="input">
+                        <input type="search" placeholder="Search">
+                        <div><i class="fa-solid fa-magnifying-glass"></i></div>
+                    </div>
+                </div>
+                <div class="appo">
+                    <div class="note">
+                        <div class="image">
+                            <img src="imgs/appoint.png" alt="">
+                        </div>
+                        <p>You have no <span>appointments</span>!</p>
+                    </div>
+                    <div class="head">
+                       No 
+                    </div>
+                    <div class="head">
+                        Date 
+                     </div>
+
+                     <div class="head">
+                        Id 
+                     </div>
+                     <div class="head">
+                        Name 
+                     </div>
+
+                     <div class="head">
+                        Age 
+                     </div>
+                     <div class="head">
+                        Gender 
+                     </div>
+                     <div class="head">
+                        Settings 
+                     </div>
+                    <div class="options">
+                        <i class="fa-solid fa-pencil"></i>
+                        <i class="fa-solid fa-trash"></i>
+                    </div>
+                </div>
+                <div class="main-bt">
+                    <button class="button">Set An Appointment</button>
+                </div>
+            </div>
+            <div group="6" index=""0>
+                <h2>System Status</h2>
+                <div>
+                    <i class="fa-solid fa-check"></i>
+                    <p>All Servers Are Working!<span><br>No problems detected</span></p>
+                </div>
+            </div>
+            <div group="3" index="0">
+                <h2>Financial Overview</h2>
+                <div class="cont">
+                <div class="image">
+                    <img src="imgs/graph.png" alt="">
+                </div>
+                <ul>
+                    <li>Jan</li>
+                    <li>Feb</li>
+                    <li>Mar</li>
+                    <li>Apr</li>
+                    <li>May</li>
+                    <li>Jun</li>
+                </ul>
+                </div>
+            </div>
+            <div group="3" index="1">
+                <h2>Top Rated Doctors</h2>
+                    <i class="fa-solid fa-angles-left"></i>
+                    <div class="wrapper">
+                        <div class="doctors">
+                            <div class="doctor">
+                                <div class="image">
+                                    <img src="imgs/Doctor1.png" alt="">
+                                </div>
+                                <div class="text">
+                                    <p>
+                                        Dr.Jonh Doe
+                                    </p>
+                                    <p>Surgeon</p>
+                                    <p>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star-half"></i>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="doctor">
+                                <div class="image">
+                                    <img src="imgs/Doctor2.png" alt="">
+                                </div>
+                                <div class="text">
+                                    <p>
+                                        Dr.Jonh Doe
+                                    </p>
+                                    <p>Surgeon</p>
+                                    <p>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="doctor">
+                                <div class="image">
+                                    <img src="imgs/Doctor3.png" alt="">
+                                </div>
+                                <div class="text">
+                                    <p> 
+                                        Dr.Jonh Doe
+                                    </p>
+                                    <p>Surgeon</p>
+                                    <p>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="doctor">
+                                <div class="image">
+                                    <img src="imgs/Doctor4.png" alt="">
+                                </div>
+                                <div class="text">
+                                    <p>
+                                        Dr.Jonh Doe
+                                    </p>
+                                    <p>Surgeon</p>
+                                    <p>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star-half"></i>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="doctor">
+                                <div class="image">
+                                    <img src="imgs/Doctor5.png" alt="">
+                                </div>
+                                <div class="text">
+                                    <p>
+                                        Dr.Jonh Doe
+                                    </p>
+                                    <p>Surgeon</p>
+                                    <p>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-angles-right"></i>
+            </div>
+            <div group="7" index="0">
+                <h2>Surgery Success</h2>
+                <div class="wrapper">
+                    <div class="image">
+                        <img src="imgs/prg.svg" alt="">
+                    </div>
+                    <div class="info">
+                        <p>Unsuccessful Cases</p>
+                        <p>2 cases</p>
+                        <ul>
+                            <li><span><span></span>case:</span>post-surgery complications</li>
+                            <li><span><span></span>case:</span>cardiac arrest during surgery</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="main settings non-active">
+            <div>
+                <div class="setting">
+                    <h1>User profile & role management</h1>
+                    <div class="cont">
+                        <div class="image">
+                            <div>
+                                <img src="imgs/team-1.png" alt="">
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-camera"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <p><span>User Name : </span><span>John Doe</span></p>
+                            <p><span>Main Role : </span><span>Admin</span></p>
+                            <p><span>Your Email : </span><span>abdo0500094112@gmail.com</span></p>
+                            <p><span>Password : </span><span>**********</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="setting">
+                    <h1>System Preferences</h1>
+                    <div>
+                        <div>
+                            <label for="sel-l">Language</label>
+                            <select name="" id="sel-l">
+                                <option value="0">English</option>
+                                <option value="1">Arabic</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="sel-t">Theme</label>
+                            <select name="" id="sel-t">
+                                <option value="0">Light</option>
+                                <option value="1">Dark</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="sel-l">Time Format</label>
+                            <select name="" id="sel-l">
+                                <option value="0">24-hour</option>
+                                <option value="1">12-hour</option>
+                            </select>
+                        </div>
+                        <div>
+                            <span>Color Scheme</span>
+                            <ul>
+                                <li></li>
+                                <li></li>
+                                <li></li>
+                                <li></li>    
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="setting">
+                    <h1>Widgets</h1>
+                    <ul>
+                        <li>
+                            <h2>Widget 1</h2>
+                            <i class="fa-solid fa-eye"></i>
+                        </li>
+                        <li>
+                            <h2>Widget 2</h2>
+                            <i class="fa-solid fa-eye"></i>
+                        </li>
+                        <li>
+                            <h2>Widget 3</h2>
+                            <i class="fa-solid fa-eye"></i>
+                        </li>
+                        <li>
+                            <h2>Widget 4</h2>
+                            <i class="fa-solid fa-eye"></i>
+                        </li>
+                        <li>
+                            <h2>Widget 5</h2>
+                            <i class="fa-solid fa-eye"></i>
+                        </li>
+                        <li>
+                            <h2>Widget 6</h2>
+                            <i class="fa-solid fa-eye"></i>
+                        </li>
+                        <li>
+                            <h2>Widget 7</h2>
+                            <i class="fa-solid fa-eye"></i>
+                        </li>
+                        <li>
+                            <h2>Widget 8</h2>
+                            <i class="fa-solid fa-eye"></i>
+                        </li>
+                        <li>
+                            <h2>Widget 9</h2>
+                            <i class="fa-solid fa-eye"></i>
+                        </li>
+                        <li>
+                            <h2>Widget 10</h2>
+                            <i class="fa-solid fa-eye"></i>
+                        </li>
+                        <li>
+                            <h2>Widget 11</h2>
+                            <i class="fa-solid fa-eye"></i>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="main doctor-sec non-active ">
+            <div>
+                <h1>Our Doctors</h1>
+                <div class="cont">
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="doctor">
+                        <div class="image">
+                            <img src="imgs/Doctor1.png" alt="">
+                        </div>
+                        <div class="wrapper">
+                            <div>
+                                <p>Name :</p>
+                                <p>John Doe</p>
+                            </div>
+                            <div class="field">
+                                <p>Medical Specialty :</p>
+                                <p>Surgeon</p>
+                            </div>
+                            <div>
+                                <p>Feedback :</p>
+                                <p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star-half"></i>
+                                </p>
+                            </div>
+                            <div>
+                                <p>Working Hours :</p>
+                                <p>4:00 pm to 9:00 pm</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="main appointments non-active">
+            <div>
+                <h1>Scheduled Appointments</h1>
+                <div>
+                    <div class="input">
+                        <input type="search" placeholder="Search">
+                        <div><i class="fa-solid fa-magnifying-glass"></i></div>
+                        <div></div>
+                    </div>
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+            </div>
+
+            <div class="cont">
+            </div>
+            <div>
+                You have no appointments!
+            </div>
+            <div class="card">
+                <div>
+                    <p>No</p>
+                    <p>1</p>
+                </div>
+                <div>
+                    <p>Date</p>
+                    <p>10/21/2012</p>
+                </div>
+                <div>
+                    <p>Id</p>
+                    <p>4466565</p>
+                </div>
+                <div>
+                    <p>Name</p>
+                    <p>mohamed</p>
+                </div>
+                <div>
+                    <p>Age</p>
+                    <p>56</p>
+                </div>
+                <div>
+                    <p>Gender</p>
+                    <p>Male</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-pencil"></i>
+                    <i class="fa-solid fa-trash"></i>
+                </div>
+            </div> 
+
+        </section>
+        <section class="main profits non-active">
+            <h1>Our Profits</h1>
+            <div class="cont">
+                <div>
+                    <h2>Total Profits</h2>
+                    <div>
+                        <span>$</span>
+                        <div class="wrapper">
+                            <span>$250,000</span>
+                            <span>
+                                <i class="fa-solid fa-arrow-up"></i>
+                                5.4%
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2>Monthly Profits</h2>
+                    <div>
+                        <div class="image">
+                            <ul>
+                                <li>40</li>
+                                <li>30</li>
+                                <li>20</li>
+                                <li>10</li>
+                                <li>0</li>
+                            </ul>
+                            <img src="imgs/graph (1).png" alt="">
+                            <ul>
+                                <li>Jan</li>
+                                <li>Feb</li>
+                                <li>Mar</li>
+                                <li>Apr</li>
+                                <li>May</li>
+                                <li>Jun</li>
+                                <li>Jul</li>
+                                <li>Aug</li>
+                                <li>Sep</li>
+                                <li>Oct</li>
+                                <li>Nov</li>
+                                <li>Dec</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2>Average Profit Per Patient</h2>
+                    <div class="wrapper">
+                        <i class="fa-solid fa-user"></i>
+                        <p>$450</p>        
+                    </div>
+                </div>
+                <div>
+                    <h2>Profit By Department</h2>
+                    <ul>
+                        <li>
+                            <span>Surgery</span>
+                            <span></span>
+                        </li>
+                        <li>
+                            <span>Labs</span>
+                            <span></span>
+                        </li>
+                        <li>
+                            <span>Pharmacy</span>
+                            <span></span>
+                        </li>
+                        <li>
+                            <span>Appointments</span>
+                            <span></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </section>
+        <section class="main repo non-active">
+            <div>
+                <h1>New Reports</h1> 
+                <i class="fa-solid fa-plus"></i>
+            </div>
+            <div class="reports">
+            </div>
+            <div>You have no reports</div>
+            <div class="report">
+            <div class="image">
+                <img src="imgs/HVAC.png" alt="">
+            </div>
+            <div class="wrapper">
+                <p>hello mr ali lol</p>
+                <p>2025-08-07 at 20:40</p>
+            </div>
+            <div class="checked">
+                Checked
+            </div>
+        </div>
+        </section>
+    </div>
+    <div class="overlay"></div>
+    <!-- <a href="https://www.vecteezy.com/free-vector/doctor">Doctor Vectors by Vecteezy</a>
+    <a href="https://www.flaticon.com/free-icons/patient" title="patient icons">Patient icons created by Freepik - Flaticon</a> -->
+    <script src="dash_script.js"></script>
+</body>
+</html>
